@@ -1,0 +1,1657 @@
+{
+	"mode": "browser",
+	"block": {
+		"controls": [
+			{
+				"id": "effect",
+				"label": "Effect",
+				"hint": "Which of the 232 effects plays, by kind.",
+				"type": "choice",
+				"options": [
+					{
+						"value": "fire/brazier",
+						"label": "Brazier",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-brazier.webp"
+					},
+					{
+						"value": "fire/campfire",
+						"label": "Campfire",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-campfire.webp"
+					},
+					{
+						"value": "fire/candle",
+						"label": "Candle",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-candle.webp"
+					},
+					{
+						"value": "fire/fire-breath",
+						"label": "Fire breath",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-fire-breath.webp"
+					},
+					{
+						"value": "fire/fire-ring",
+						"label": "Fire ring",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-fire-ring.webp"
+					},
+					{
+						"value": "fire/fire-tornado",
+						"label": "Fire tornado",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-fire-tornado.webp"
+					},
+					{
+						"value": "fire/fireball",
+						"label": "Fireball",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-fireball.webp"
+					},
+					{
+						"value": "fire/flame-pillar",
+						"label": "Flame pillar",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-flame-pillar.webp"
+					},
+					{
+						"value": "fire/flamethrower",
+						"label": "Flamethrower",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-flamethrower.webp"
+					},
+					{
+						"value": "fire/meteor",
+						"label": "Meteor",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-meteor.webp"
+					},
+					{
+						"value": "fire/spirit-flame",
+						"label": "Spirit flame",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-spirit-flame.webp"
+					},
+					{
+						"value": "fire/torch",
+						"label": "Torch",
+						"group": "Fire",
+						"image": "thumbs/effects/fire-torch.webp"
+					},
+					{
+						"value": "explosions/barrel-explosion",
+						"label": "Barrel explosion",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-barrel-explosion.webp"
+					},
+					{
+						"value": "explosions/big-explosion",
+						"label": "Big explosion",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-big-explosion.webp"
+					},
+					{
+						"value": "explosions/cartoon-pow",
+						"label": "Cartoon POW",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-cartoon-pow.webp"
+					},
+					{
+						"value": "explosions/dirt-explosion",
+						"label": "Dirt explosion",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-dirt-explosion.webp"
+					},
+					{
+						"value": "explosions/firework-burst",
+						"label": "Firework burst",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-firework-burst.webp"
+					},
+					{
+						"value": "explosions/firework-rocket",
+						"label": "Firework rocket",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-firework-rocket.webp"
+					},
+					{
+						"value": "explosions/grenade",
+						"label": "Grenade",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-grenade.webp"
+					},
+					{
+						"value": "explosions/implosion",
+						"label": "Implosion",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-implosion.webp"
+					},
+					{
+						"value": "explosions/nuke",
+						"label": "Nuke",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-nuke.webp"
+					},
+					{
+						"value": "explosions/plasma-explosion",
+						"label": "Plasma explosion",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-plasma-explosion.webp"
+					},
+					{
+						"value": "explosions/small-explosion",
+						"label": "Explosion",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-small-explosion.webp"
+					},
+					{
+						"value": "explosions/smoke-bomb",
+						"label": "Smoke bomb",
+						"group": "Explosions",
+						"image": "thumbs/effects/explosions-smoke-bomb.webp"
+					},
+					{
+						"value": "water/bubbles",
+						"label": "Bubbles",
+						"group": "Water",
+						"image": "thumbs/effects/water-bubbles.webp"
+					},
+					{
+						"value": "water/drip",
+						"label": "Drip",
+						"group": "Water",
+						"image": "thumbs/effects/water-drip.webp"
+					},
+					{
+						"value": "water/fountain",
+						"label": "Fountain",
+						"group": "Water",
+						"image": "thumbs/effects/water-fountain.webp"
+					},
+					{
+						"value": "water/geyser",
+						"label": "Geyser",
+						"group": "Water",
+						"image": "thumbs/effects/water-geyser.webp"
+					},
+					{
+						"value": "water/rain-splash",
+						"label": "Rain splash",
+						"group": "Water",
+						"image": "thumbs/effects/water-rain-splash.webp"
+					},
+					{
+						"value": "water/ripples",
+						"label": "Ripples",
+						"group": "Water",
+						"image": "thumbs/effects/water-ripples.webp"
+					},
+					{
+						"value": "water/splash",
+						"label": "Splash",
+						"group": "Water",
+						"image": "thumbs/effects/water-splash.webp"
+					},
+					{
+						"value": "water/water-jet",
+						"label": "Water jet",
+						"group": "Water",
+						"image": "thumbs/effects/water-water-jet.webp"
+					},
+					{
+						"value": "water/water-orb",
+						"label": "Water orb",
+						"group": "Water",
+						"image": "thumbs/effects/water-water-orb.webp"
+					},
+					{
+						"value": "water/waterfall",
+						"label": "Waterfall",
+						"group": "Water",
+						"image": "thumbs/effects/water-waterfall.webp"
+					},
+					{
+						"value": "water/wave-crash",
+						"label": "Wave crash",
+						"group": "Water",
+						"image": "thumbs/effects/water-wave-crash.webp"
+					},
+					{
+						"value": "water/whirlpool",
+						"label": "Whirlpool",
+						"group": "Water",
+						"image": "thumbs/effects/water-whirlpool.webp"
+					},
+					{
+						"value": "ice/blizzard-vortex",
+						"label": "Blizzard vortex",
+						"group": "Ice",
+						"image": "thumbs/effects/ice-blizzard-vortex.webp"
+					},
+					{
+						"value": "ice/freeze",
+						"label": "Freeze",
+						"group": "Ice",
+						"image": "thumbs/effects/ice-freeze.webp"
+					},
+					{
+						"value": "ice/frost-breath",
+						"label": "Frost breath",
+						"group": "Ice",
+						"image": "thumbs/effects/ice-frost-breath.webp"
+					},
+					{
+						"value": "ice/frost-nova",
+						"label": "Frost nova",
+						"group": "Ice",
+						"image": "thumbs/effects/ice-frost-nova.webp"
+					},
+					{
+						"value": "ice/ice-crystal",
+						"label": "Ice crystal",
+						"group": "Ice",
+						"image": "thumbs/effects/ice-ice-crystal.webp"
+					},
+					{
+						"value": "ice/ice-lance",
+						"label": "Ice lance",
+						"group": "Ice",
+						"image": "thumbs/effects/ice-ice-lance.webp"
+					},
+					{
+						"value": "ice/ice-shatter",
+						"label": "Ice shatter",
+						"group": "Ice",
+						"image": "thumbs/effects/ice-ice-shatter.webp"
+					},
+					{
+						"value": "ice/ice-spikes",
+						"label": "Ice spikes",
+						"group": "Ice",
+						"image": "thumbs/effects/ice-ice-spikes.webp"
+					},
+					{
+						"value": "ice/icicle-fall",
+						"label": "Icicle fall",
+						"group": "Ice",
+						"image": "thumbs/effects/ice-icicle-fall.webp"
+					},
+					{
+						"value": "ice/snowflake-burst",
+						"label": "Snowflake burst",
+						"group": "Ice",
+						"image": "thumbs/effects/ice-snowflake-burst.webp"
+					},
+					{
+						"value": "lightning/ball-lightning",
+						"label": "Ball lightning",
+						"group": "Lightning",
+						"image": "thumbs/effects/lightning-ball-lightning.webp"
+					},
+					{
+						"value": "lightning/chain-lightning",
+						"label": "Chain lightning",
+						"group": "Lightning",
+						"image": "thumbs/effects/lightning-chain-lightning.webp"
+					},
+					{
+						"value": "lightning/charge-up",
+						"label": "Charge up",
+						"group": "Lightning",
+						"image": "thumbs/effects/lightning-charge-up.webp"
+					},
+					{
+						"value": "lightning/electrified",
+						"label": "Electrified",
+						"group": "Lightning",
+						"image": "thumbs/effects/lightning-electrified.webp"
+					},
+					{
+						"value": "lightning/lightning-strike",
+						"label": "Lightning strike",
+						"group": "Lightning",
+						"image": "thumbs/effects/lightning-lightning-strike.webp"
+					},
+					{
+						"value": "lightning/plasma-ball",
+						"label": "Plasma ball",
+						"group": "Lightning",
+						"image": "thumbs/effects/lightning-plasma-ball.webp"
+					},
+					{
+						"value": "lightning/spark-arc",
+						"label": "Spark arc",
+						"group": "Lightning",
+						"image": "thumbs/effects/lightning-spark-arc.webp"
+					},
+					{
+						"value": "lightning/storm-cloud",
+						"label": "Storm cloud",
+						"group": "Lightning",
+						"image": "thumbs/effects/lightning-storm-cloud.webp"
+					},
+					{
+						"value": "lightning/tesla-coil",
+						"label": "Tesla coil",
+						"group": "Lightning",
+						"image": "thumbs/effects/lightning-tesla-coil.webp"
+					},
+					{
+						"value": "lightning/thunderclap",
+						"label": "Thunderclap",
+						"group": "Lightning",
+						"image": "thumbs/effects/lightning-thunderclap.webp"
+					},
+					{
+						"value": "lightning/zap-hit",
+						"label": "Zap hit",
+						"group": "Lightning",
+						"image": "thumbs/effects/lightning-zap-hit.webp"
+					},
+					{
+						"value": "scifi/emp-blast",
+						"label": "EMP blast",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-emp-blast.webp"
+					},
+					{
+						"value": "scifi/energy-core",
+						"label": "Energy core",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-energy-core.webp"
+					},
+					{
+						"value": "scifi/force-field",
+						"label": "Force field",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-force-field.webp"
+					},
+					{
+						"value": "scifi/glitch",
+						"label": "Glitch",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-glitch.webp"
+					},
+					{
+						"value": "scifi/hologram",
+						"label": "Hologram",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-hologram.webp"
+					},
+					{
+						"value": "scifi/jetpack",
+						"label": "Jetpack",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-jetpack.webp"
+					},
+					{
+						"value": "scifi/laser-grid",
+						"label": "Laser grid",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-laser-grid.webp"
+					},
+					{
+						"value": "scifi/scanner",
+						"label": "Scanner",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-scanner.webp"
+					},
+					{
+						"value": "scifi/teleporter-pad",
+						"label": "Teleporter pad",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-teleporter-pad.webp"
+					},
+					{
+						"value": "scifi/tractor-beam",
+						"label": "Tractor beam",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-tractor-beam.webp"
+					},
+					{
+						"value": "scifi/warp-in",
+						"label": "Warp in",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-warp-in.webp"
+					},
+					{
+						"value": "scifi/warp-out",
+						"label": "Warp out",
+						"group": "Sci-fi",
+						"image": "thumbs/effects/scifi-warp-out.webp"
+					},
+					{
+						"value": "melee/claw-swipe",
+						"label": "Claw swipe",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-claw-swipe.webp"
+					},
+					{
+						"value": "melee/dagger-flurry",
+						"label": "Dagger flurry",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-dagger-flurry.webp"
+					},
+					{
+						"value": "melee/double-slash",
+						"label": "Double slash",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-double-slash.webp"
+					},
+					{
+						"value": "melee/hammer-smash",
+						"label": "Hammer smash",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-hammer-smash.webp"
+					},
+					{
+						"value": "melee/heavy-cleave",
+						"label": "Heavy cleave",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-heavy-cleave.webp"
+					},
+					{
+						"value": "melee/scythe-reap",
+						"label": "Scythe reap",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-scythe-reap.webp"
+					},
+					{
+						"value": "melee/spear-sweep",
+						"label": "Spear sweep",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-spear-sweep.webp"
+					},
+					{
+						"value": "melee/spin-slash",
+						"label": "Spin slash",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-spin-slash.webp"
+					},
+					{
+						"value": "melee/sword-slash",
+						"label": "Sword slash",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-sword-slash.webp"
+					},
+					{
+						"value": "melee/thrust",
+						"label": "Thrust",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-thrust.webp"
+					},
+					{
+						"value": "melee/uppercut",
+						"label": "Uppercut",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-uppercut.webp"
+					},
+					{
+						"value": "melee/whip-crack",
+						"label": "Whip crack",
+						"group": "Melee",
+						"image": "thumbs/effects/melee-whip-crack.webp"
+					},
+					{
+						"value": "impacts/blunt-hit",
+						"label": "Blunt hit",
+						"group": "Impacts",
+						"image": "thumbs/effects/impacts-blunt-hit.webp"
+					},
+					{
+						"value": "impacts/bullet-impact",
+						"label": "Bullet impact",
+						"group": "Impacts",
+						"image": "thumbs/effects/impacts-bullet-impact.webp"
+					},
+					{
+						"value": "impacts/crit-hit",
+						"label": "Critical hit",
+						"group": "Impacts",
+						"image": "thumbs/effects/impacts-crit-hit.webp"
+					},
+					{
+						"value": "impacts/ground-slam",
+						"label": "Ground slam",
+						"group": "Impacts",
+						"image": "thumbs/effects/impacts-ground-slam.webp"
+					},
+					{
+						"value": "impacts/heavy-landing",
+						"label": "Heavy landing",
+						"group": "Impacts",
+						"image": "thumbs/effects/impacts-heavy-landing.webp"
+					},
+					{
+						"value": "impacts/hit-flash",
+						"label": "Hit flash",
+						"group": "Impacts",
+						"image": "thumbs/effects/impacts-hit-flash.webp"
+					},
+					{
+						"value": "impacts/hit-spark",
+						"label": "Hit spark",
+						"group": "Impacts",
+						"image": "thumbs/effects/impacts-hit-spark.webp"
+					},
+					{
+						"value": "impacts/impact-frame",
+						"label": "Impact frame",
+						"group": "Impacts",
+						"image": "thumbs/effects/impacts-impact-frame.webp"
+					},
+					{
+						"value": "impacts/parry",
+						"label": "Parry",
+						"group": "Impacts",
+						"image": "thumbs/effects/impacts-parry.webp"
+					},
+					{
+						"value": "impacts/ricochet",
+						"label": "Ricochet",
+						"group": "Impacts",
+						"image": "thumbs/effects/impacts-ricochet.webp"
+					},
+					{
+						"value": "impacts/shield-block",
+						"label": "Shield block",
+						"group": "Impacts",
+						"image": "thumbs/effects/impacts-shield-block.webp"
+					},
+					{
+						"value": "projectiles/arrow",
+						"label": "Arrow",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-arrow.webp"
+					},
+					{
+						"value": "projectiles/bullet-tracer",
+						"label": "Bullet tracer",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-bullet-tracer.webp"
+					},
+					{
+						"value": "projectiles/cannonball",
+						"label": "Cannon shot",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-cannonball.webp"
+					},
+					{
+						"value": "projectiles/energy-disc",
+						"label": "Energy disc",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-energy-disc.webp"
+					},
+					{
+						"value": "projectiles/flare",
+						"label": "Signal flare",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-flare.webp"
+					},
+					{
+						"value": "projectiles/homing-missile",
+						"label": "Homing missile",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-homing-missile.webp"
+					},
+					{
+						"value": "projectiles/laser-bolt",
+						"label": "Laser bolt",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-laser-bolt.webp"
+					},
+					{
+						"value": "projectiles/magic-missile",
+						"label": "Magic missile",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-magic-missile.webp"
+					},
+					{
+						"value": "projectiles/muzzle-pistol",
+						"label": "Pistol shot",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-muzzle-pistol.webp"
+					},
+					{
+						"value": "projectiles/muzzle-shotgun",
+						"label": "Shotgun blast",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-muzzle-shotgun.webp"
+					},
+					{
+						"value": "projectiles/muzzle-smg",
+						"label": "SMG burst",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-muzzle-smg.webp"
+					},
+					{
+						"value": "projectiles/plasma-shot",
+						"label": "Plasma shot",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-plasma-shot.webp"
+					},
+					{
+						"value": "projectiles/rocket",
+						"label": "Rocket",
+						"group": "Projectiles",
+						"image": "thumbs/effects/projectiles-rocket.webp"
+					},
+					{
+						"value": "spawn/coin-drop",
+						"label": "Coin drop",
+						"group": "Spawn & death",
+						"image": "thumbs/effects/spawn-coin-drop.webp"
+					},
+					{
+						"value": "spawn/disintegrate",
+						"label": "Disintegrate",
+						"group": "Spawn & death",
+						"image": "thumbs/effects/spawn-disintegrate.webp"
+					},
+					{
+						"value": "spawn/dissolve-burn",
+						"label": "Dissolve burn",
+						"group": "Spawn & death",
+						"image": "thumbs/effects/spawn-dissolve-burn.webp"
+					},
+					{
+						"value": "spawn/egg-hatch",
+						"label": "Egg hatch",
+						"group": "Spawn & death",
+						"image": "thumbs/effects/spawn-egg-hatch.webp"
+					},
+					{
+						"value": "spawn/poof",
+						"label": "Poof",
+						"group": "Spawn & death",
+						"image": "thumbs/effects/spawn-poof.webp"
+					},
+					{
+						"value": "spawn/respawn-beam",
+						"label": "Respawn beam",
+						"group": "Spawn & death",
+						"image": "thumbs/effects/spawn-respawn-beam.webp"
+					},
+					{
+						"value": "spawn/shatter-death",
+						"label": "Shatter death",
+						"group": "Spawn & death",
+						"image": "thumbs/effects/spawn-shatter-death.webp"
+					},
+					{
+						"value": "spawn/soul-rise",
+						"label": "Soul rise",
+						"group": "Spawn & death",
+						"image": "thumbs/effects/spawn-soul-rise.webp"
+					},
+					{
+						"value": "spawn/spawn-portal",
+						"label": "Spawn portal",
+						"group": "Spawn & death",
+						"image": "thumbs/effects/spawn-spawn-portal.webp"
+					},
+					{
+						"value": "spawn/summon-rise",
+						"label": "Summon rise",
+						"group": "Spawn & death",
+						"image": "thumbs/effects/spawn-summon-rise.webp"
+					},
+					{
+						"value": "arcane/arcane-beam",
+						"label": "Arcane beam",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-arcane-beam.webp"
+					},
+					{
+						"value": "arcane/arcane-missiles",
+						"label": "Arcane missiles",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-arcane-missiles.webp"
+					},
+					{
+						"value": "arcane/arcane-orb",
+						"label": "Arcane orb",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-arcane-orb.webp"
+					},
+					{
+						"value": "arcane/blink-in",
+						"label": "Blink in",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-blink-in.webp"
+					},
+					{
+						"value": "arcane/blink-out",
+						"label": "Blink out",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-blink-out.webp"
+					},
+					{
+						"value": "arcane/magic-circle-cast",
+						"label": "Magic circle cast",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-magic-circle-cast.webp"
+					},
+					{
+						"value": "arcane/mana-burst",
+						"label": "Mana burst",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-mana-burst.webp"
+					},
+					{
+						"value": "arcane/portal",
+						"label": "Portal",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-portal.webp"
+					},
+					{
+						"value": "arcane/rune-circle",
+						"label": "Rune circle",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-rune-circle.webp"
+					},
+					{
+						"value": "arcane/spell-charge",
+						"label": "Spell charge",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-spell-charge.webp"
+					},
+					{
+						"value": "arcane/star-fall",
+						"label": "Star fall",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-star-fall.webp"
+					},
+					{
+						"value": "arcane/time-stop",
+						"label": "Time stop",
+						"group": "Arcane",
+						"image": "thumbs/effects/arcane-time-stop.webp"
+					},
+					{
+						"value": "holy/blessing",
+						"label": "Blessing",
+						"group": "Holy",
+						"image": "thumbs/effects/holy-blessing.webp"
+					},
+					{
+						"value": "holy/divine-shield",
+						"label": "Divine shield",
+						"group": "Holy",
+						"image": "thumbs/effects/holy-divine-shield.webp"
+					},
+					{
+						"value": "holy/feather-burst",
+						"label": "Feather burst",
+						"group": "Holy",
+						"image": "thumbs/effects/holy-feather-burst.webp"
+					},
+					{
+						"value": "holy/halo",
+						"label": "Halo",
+						"group": "Holy",
+						"image": "thumbs/effects/holy-halo.webp"
+					},
+					{
+						"value": "holy/heal",
+						"label": "Heal",
+						"group": "Holy",
+						"image": "thumbs/effects/holy-heal.webp"
+					},
+					{
+						"value": "holy/heal-aoe",
+						"label": "Healing ring",
+						"group": "Holy",
+						"image": "thumbs/effects/holy-heal-aoe.webp"
+					},
+					{
+						"value": "holy/holy-pillar",
+						"label": "Holy pillar",
+						"group": "Holy",
+						"image": "thumbs/effects/holy-holy-pillar.webp"
+					},
+					{
+						"value": "holy/resurrection",
+						"label": "Resurrection",
+						"group": "Holy",
+						"image": "thumbs/effects/holy-resurrection.webp"
+					},
+					{
+						"value": "holy/smite",
+						"label": "Smite",
+						"group": "Holy",
+						"image": "thumbs/effects/holy-smite.webp"
+					},
+					{
+						"value": "holy/sunburst",
+						"label": "Sunburst",
+						"group": "Holy",
+						"image": "thumbs/effects/holy-sunburst.webp"
+					},
+					{
+						"value": "shadow/black-hole",
+						"label": "Black hole",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-black-hole.webp"
+					},
+					{
+						"value": "shadow/curse",
+						"label": "Curse",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-curse.webp"
+					},
+					{
+						"value": "shadow/dark-explosion",
+						"label": "Dark explosion",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-dark-explosion.webp"
+					},
+					{
+						"value": "shadow/eclipse",
+						"label": "Eclipse",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-eclipse.webp"
+					},
+					{
+						"value": "shadow/grasping-hands",
+						"label": "Grasping hands",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-grasping-hands.webp"
+					},
+					{
+						"value": "shadow/hex-sigil",
+						"label": "Hex sigil",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-hex-sigil.webp"
+					},
+					{
+						"value": "shadow/life-steal",
+						"label": "Life steal",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-life-steal.webp"
+					},
+					{
+						"value": "shadow/necro-skulls",
+						"label": "Necro skulls",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-necro-skulls.webp"
+					},
+					{
+						"value": "shadow/shadow-flames",
+						"label": "Shadow flames",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-shadow-flames.webp"
+					},
+					{
+						"value": "shadow/shadow-tendrils",
+						"label": "Shadow tendrils",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-shadow-tendrils.webp"
+					},
+					{
+						"value": "shadow/soul-drain",
+						"label": "Soul drain",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-soul-drain.webp"
+					},
+					{
+						"value": "shadow/void-orb",
+						"label": "Void orb",
+						"group": "Shadow",
+						"image": "thumbs/effects/shadow-void-orb.webp"
+					},
+					{
+						"value": "status/bleeding",
+						"label": "Bleeding",
+						"group": "Status",
+						"image": "thumbs/effects/status-bleeding.webp"
+					},
+					{
+						"value": "status/burning",
+						"label": "Burning",
+						"group": "Status",
+						"image": "thumbs/effects/status-burning.webp"
+					},
+					{
+						"value": "status/charmed",
+						"label": "Charmed",
+						"group": "Status",
+						"image": "thumbs/effects/status-charmed.webp"
+					},
+					{
+						"value": "status/confused",
+						"label": "Confused",
+						"group": "Status",
+						"image": "thumbs/effects/status-confused.webp"
+					},
+					{
+						"value": "status/cursed",
+						"label": "Cursed",
+						"group": "Status",
+						"image": "thumbs/effects/status-cursed.webp"
+					},
+					{
+						"value": "status/frozen",
+						"label": "Frozen",
+						"group": "Status",
+						"image": "thumbs/effects/status-frozen.webp"
+					},
+					{
+						"value": "status/haste",
+						"label": "Haste",
+						"group": "Status",
+						"image": "thumbs/effects/status-haste.webp"
+					},
+					{
+						"value": "status/petrified",
+						"label": "Petrified",
+						"group": "Status",
+						"image": "thumbs/effects/status-petrified.webp"
+					},
+					{
+						"value": "status/poisoned",
+						"label": "Poisoned",
+						"group": "Status",
+						"image": "thumbs/effects/status-poisoned.webp"
+					},
+					{
+						"value": "status/rage",
+						"label": "Rage",
+						"group": "Status",
+						"image": "thumbs/effects/status-rage.webp"
+					},
+					{
+						"value": "status/sleep",
+						"label": "Sleep",
+						"group": "Status",
+						"image": "thumbs/effects/status-sleep.webp"
+					},
+					{
+						"value": "status/slowed",
+						"label": "Slowed",
+						"group": "Status",
+						"image": "thumbs/effects/status-slowed.webp"
+					},
+					{
+						"value": "status/stunned",
+						"label": "Stunned",
+						"group": "Status",
+						"image": "thumbs/effects/status-stunned.webp"
+					},
+					{
+						"value": "nature/acid-splash",
+						"label": "Acid splash",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-acid-splash.webp"
+					},
+					{
+						"value": "nature/boulder",
+						"label": "Boulder",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-boulder.webp"
+					},
+					{
+						"value": "nature/earth-spike",
+						"label": "Earth spike",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-earth-spike.webp"
+					},
+					{
+						"value": "nature/healing-bloom",
+						"label": "Healing bloom",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-healing-bloom.webp"
+					},
+					{
+						"value": "nature/leaf-storm",
+						"label": "Leaf storm",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-leaf-storm.webp"
+					},
+					{
+						"value": "nature/poison-cloud",
+						"label": "Poison cloud",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-poison-cloud.webp"
+					},
+					{
+						"value": "nature/quake",
+						"label": "Quake",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-quake.webp"
+					},
+					{
+						"value": "nature/root-snare",
+						"label": "Root snare",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-root-snare.webp"
+					},
+					{
+						"value": "nature/spore-burst",
+						"label": "Spore burst",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-spore-burst.webp"
+					},
+					{
+						"value": "nature/thorns",
+						"label": "Thorns",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-thorns.webp"
+					},
+					{
+						"value": "nature/tornado",
+						"label": "Tornado",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-tornado.webp"
+					},
+					{
+						"value": "nature/toxic-puddle",
+						"label": "Toxic puddle",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-toxic-puddle.webp"
+					},
+					{
+						"value": "nature/vine-whip",
+						"label": "Vine whip",
+						"group": "Nature",
+						"image": "thumbs/effects/nature-vine-whip.webp"
+					},
+					{
+						"value": "weather/aurora",
+						"label": "Aurora",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-aurora.webp"
+					},
+					{
+						"value": "weather/blizzard",
+						"label": "Blizzard",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-blizzard.webp"
+					},
+					{
+						"value": "weather/cherry-blossoms",
+						"label": "Cherry blossoms",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-cherry-blossoms.webp"
+					},
+					{
+						"value": "weather/clouds",
+						"label": "Clouds",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-clouds.webp"
+					},
+					{
+						"value": "weather/falling-leaves",
+						"label": "Falling leaves",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-falling-leaves.webp"
+					},
+					{
+						"value": "weather/fireflies",
+						"label": "Fireflies",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-fireflies.webp"
+					},
+					{
+						"value": "weather/fog",
+						"label": "Fog",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-fog.webp"
+					},
+					{
+						"value": "weather/god-rays",
+						"label": "God rays",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-god-rays.webp"
+					},
+					{
+						"value": "weather/rain",
+						"label": "Rain",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-rain.webp"
+					},
+					{
+						"value": "weather/shooting-stars",
+						"label": "Shooting stars",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-shooting-stars.webp"
+					},
+					{
+						"value": "weather/snow",
+						"label": "Snow",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-snow.webp"
+					},
+					{
+						"value": "weather/storm",
+						"label": "Storm",
+						"group": "Weather",
+						"image": "thumbs/effects/weather-storm.webp"
+					},
+					{
+						"value": "ui/achievement",
+						"label": "Achievement",
+						"group": "UI",
+						"image": "thumbs/effects/ui-achievement.webp"
+					},
+					{
+						"value": "ui/coin-collect",
+						"label": "Coin collect",
+						"group": "UI",
+						"image": "thumbs/effects/ui-coin-collect.webp"
+					},
+					{
+						"value": "ui/combo-counter",
+						"label": "Combo counter",
+						"group": "UI",
+						"image": "thumbs/effects/ui-combo-counter.webp"
+					},
+					{
+						"value": "ui/confetti",
+						"label": "Confetti",
+						"group": "UI",
+						"image": "thumbs/effects/ui-confetti.webp"
+					},
+					{
+						"value": "ui/countdown",
+						"label": "Countdown",
+						"group": "UI",
+						"image": "thumbs/effects/ui-countdown.webp"
+					},
+					{
+						"value": "ui/crit-number",
+						"label": "Crit number",
+						"group": "UI",
+						"image": "thumbs/effects/ui-crit-number.webp"
+					},
+					{
+						"value": "ui/damage-number",
+						"label": "Damage number",
+						"group": "UI",
+						"image": "thumbs/effects/ui-damage-number.webp"
+					},
+					{
+						"value": "ui/exclamation",
+						"label": "Exclamation",
+						"group": "UI",
+						"image": "thumbs/effects/ui-exclamation.webp"
+					},
+					{
+						"value": "ui/health-bar-hit",
+						"label": "Health bar hit",
+						"group": "UI",
+						"image": "thumbs/effects/ui-health-bar-hit.webp"
+					},
+					{
+						"value": "ui/heart-lost",
+						"label": "Heart lost",
+						"group": "UI",
+						"image": "thumbs/effects/ui-heart-lost.webp"
+					},
+					{
+						"value": "ui/level-up",
+						"label": "Level up",
+						"group": "UI",
+						"image": "thumbs/effects/ui-level-up.webp"
+					},
+					{
+						"value": "ui/quest-complete",
+						"label": "Quest complete",
+						"group": "UI",
+						"image": "thumbs/effects/ui-quest-complete.webp"
+					},
+					{
+						"value": "pickups/chest-open",
+						"label": "Chest open",
+						"group": "Pickups",
+						"image": "thumbs/effects/pickups-chest-open.webp"
+					},
+					{
+						"value": "pickups/coin-spin",
+						"label": "Coin spin",
+						"group": "Pickups",
+						"image": "thumbs/effects/pickups-coin-spin.webp"
+					},
+					{
+						"value": "pickups/collect-burst",
+						"label": "Collect burst",
+						"group": "Pickups",
+						"image": "thumbs/effects/pickups-collect-burst.webp"
+					},
+					{
+						"value": "pickups/crystal-shard",
+						"label": "Crystal shard",
+						"group": "Pickups",
+						"image": "thumbs/effects/pickups-crystal-shard.webp"
+					},
+					{
+						"value": "pickups/gem-spin",
+						"label": "Gem spin",
+						"group": "Pickups",
+						"image": "thumbs/effects/pickups-gem-spin.webp"
+					},
+					{
+						"value": "pickups/heart-pickup",
+						"label": "Heart pickup",
+						"group": "Pickups",
+						"image": "thumbs/effects/pickups-heart-pickup.webp"
+					},
+					{
+						"value": "pickups/key-glint",
+						"label": "Key glint",
+						"group": "Pickups",
+						"image": "thumbs/effects/pickups-key-glint.webp"
+					},
+					{
+						"value": "pickups/loot-beam",
+						"label": "Loot beam",
+						"group": "Pickups",
+						"image": "thumbs/effects/pickups-loot-beam.webp"
+					},
+					{
+						"value": "pickups/potion",
+						"label": "Potion",
+						"group": "Pickups",
+						"image": "thumbs/effects/pickups-potion.webp"
+					},
+					{
+						"value": "pickups/power-star",
+						"label": "Power star",
+						"group": "Pickups",
+						"image": "thumbs/effects/pickups-power-star.webp"
+					},
+					{
+						"value": "pickups/xp-orb",
+						"label": "XP orb",
+						"group": "Pickups",
+						"image": "thumbs/effects/pickups-xp-orb.webp"
+					},
+					{
+						"value": "transitions/blinds",
+						"label": "Blinds",
+						"group": "Transitions",
+						"image": "thumbs/effects/transitions-blinds.webp"
+					},
+					{
+						"value": "transitions/burn-away",
+						"label": "Burn away",
+						"group": "Transitions",
+						"image": "thumbs/effects/transitions-burn-away.webp"
+					},
+					{
+						"value": "transitions/crt-off",
+						"label": "CRT off",
+						"group": "Transitions",
+						"image": "thumbs/effects/transitions-crt-off.webp"
+					},
+					{
+						"value": "transitions/diamond-wipe",
+						"label": "Diamond wipe",
+						"group": "Transitions",
+						"image": "thumbs/effects/transitions-diamond-wipe.webp"
+					},
+					{
+						"value": "transitions/glitch-wipe",
+						"label": "Glitch wipe",
+						"group": "Transitions",
+						"image": "thumbs/effects/transitions-glitch-wipe.webp"
+					},
+					{
+						"value": "transitions/iris",
+						"label": "Iris",
+						"group": "Transitions",
+						"image": "thumbs/effects/transitions-iris.webp"
+					},
+					{
+						"value": "transitions/pixel-dissolve",
+						"label": "Pixel dissolve",
+						"group": "Transitions",
+						"image": "thumbs/effects/transitions-pixel-dissolve.webp"
+					},
+					{
+						"value": "transitions/shatter-wipe",
+						"label": "Shatter wipe",
+						"group": "Transitions",
+						"image": "thumbs/effects/transitions-shatter-wipe.webp"
+					},
+					{
+						"value": "transitions/slash-wipe",
+						"label": "Slash wipe",
+						"group": "Transitions",
+						"image": "thumbs/effects/transitions-slash-wipe.webp"
+					},
+					{
+						"value": "transitions/star-iris",
+						"label": "Star iris",
+						"group": "Transitions",
+						"image": "thumbs/effects/transitions-star-iris.webp"
+					},
+					{
+						"value": "critters/bat",
+						"label": "Bat",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-bat.webp"
+					},
+					{
+						"value": "critters/bird",
+						"label": "Bird",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-bird.webp"
+					},
+					{
+						"value": "critters/butterfly",
+						"label": "Butterfly",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-butterfly.webp"
+					},
+					{
+						"value": "critters/eyeball",
+						"label": "Eyeball",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-eyeball.webp"
+					},
+					{
+						"value": "critters/fish-school",
+						"label": "Fish school",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-fish-school.webp"
+					},
+					{
+						"value": "critters/flying-skull",
+						"label": "Flying skull",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-flying-skull.webp"
+					},
+					{
+						"value": "critters/frog",
+						"label": "Frog",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-frog.webp"
+					},
+					{
+						"value": "critters/ghost",
+						"label": "Ghost",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-ghost.webp"
+					},
+					{
+						"value": "critters/jellyfish",
+						"label": "Jellyfish",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-jellyfish.webp"
+					},
+					{
+						"value": "critters/slime",
+						"label": "Slime",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-slime.webp"
+					},
+					{
+						"value": "critters/snake",
+						"label": "Snake",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-snake.webp"
+					},
+					{
+						"value": "critters/wisp",
+						"label": "Wisp",
+						"group": "Critters",
+						"image": "thumbs/effects/critters-wisp.webp"
+					}
+				],
+				"default": "fire/campfire",
+				"images": "pixel",
+				"essential": true
+			},
+			{
+				"id": "palette",
+				"label": "Palette",
+				"hint": "Recolours the effect with one of the colour ramps, or keeps its own colours.",
+				"type": "choice",
+				"options": [
+					{
+						"value": "own",
+						"label": "Its own"
+					},
+					{
+						"value": "fire",
+						"label": "Fire"
+					},
+					{
+						"value": "ember",
+						"label": "Ember"
+					},
+					{
+						"value": "lava",
+						"label": "Lava"
+					},
+					{
+						"value": "smoke",
+						"label": "Smoke"
+					},
+					{
+						"value": "dust",
+						"label": "Dust"
+					},
+					{
+						"value": "ice",
+						"label": "Ice"
+					},
+					{
+						"value": "water",
+						"label": "Water"
+					},
+					{
+						"value": "electric",
+						"label": "Electric"
+					},
+					{
+						"value": "volt",
+						"label": "Volt"
+					},
+					{
+						"value": "poison",
+						"label": "Poison"
+					},
+					{
+						"value": "holy",
+						"label": "Holy"
+					},
+					{
+						"value": "heal",
+						"label": "Heal"
+					},
+					{
+						"value": "arcane",
+						"label": "Arcane"
+					},
+					{
+						"value": "shadow",
+						"label": "Shadow"
+					},
+					{
+						"value": "blood",
+						"label": "Blood"
+					},
+					{
+						"value": "earth",
+						"label": "Earth"
+					},
+					{
+						"value": "stone",
+						"label": "Stone"
+					},
+					{
+						"value": "gold",
+						"label": "Gold"
+					},
+					{
+						"value": "leaf",
+						"label": "Leaf"
+					},
+					{
+						"value": "wood",
+						"label": "Wood"
+					},
+					{
+						"value": "metal",
+						"label": "Metal"
+					},
+					{
+						"value": "bone",
+						"label": "Bone"
+					},
+					{
+						"value": "neon",
+						"label": "Neon"
+					},
+					{
+						"value": "cyber",
+						"label": "Cyber"
+					},
+					{
+						"value": "matrix",
+						"label": "Matrix"
+					},
+					{
+						"value": "candy",
+						"label": "Candy"
+					},
+					{
+						"value": "night",
+						"label": "Night"
+					}
+				],
+				"default": "own",
+				"essential": true
+			},
+			{
+				"id": "speed",
+				"label": "Speed",
+				"hint": "How fast it plays: 1 is as made.",
+				"type": "number",
+				"min": 0.1,
+				"max": 3,
+				"step": 0.05,
+				"default": 1,
+				"unit": "×",
+				"essential": true
+			},
+			{
+				"id": "backdrop",
+				"label": "Backdrop",
+				"hint": "What it plays over: the one it was made for, or another.",
+				"type": "choice",
+				"options": [
+					{
+						"value": "auto",
+						"label": "Its own"
+					},
+					{
+						"value": "dark",
+						"label": "Dark"
+					},
+					{
+						"value": "ground",
+						"label": "Floor"
+					},
+					{
+						"value": "sky",
+						"label": "Night sky"
+					},
+					{
+						"value": "light",
+						"label": "Light"
+					},
+					{
+						"value": "black",
+						"label": "Black"
+					}
+				],
+				"default": "auto",
+				"essential": true
+			},
+			{
+				"id": "size",
+				"label": "Size",
+				"hint": "How big the effect shows in the frame.",
+				"type": "choice",
+				"options": [
+					{
+						"value": "small",
+						"label": "Small"
+					},
+					{
+						"value": "medium",
+						"label": "Medium"
+					},
+					{
+						"value": "large",
+						"label": "Large"
+					}
+				],
+				"default": "medium"
+			},
+			{
+				"id": "mirror",
+				"label": "Mirror",
+				"hint": "Plays it facing the other way.",
+				"type": "toggle",
+				"default": false
+			},
+			{
+				"id": "character",
+				"label": "Character",
+				"hint": "Shows the stand-in character for effects that act on one (slashes, buffs, status).",
+				"type": "toggle",
+				"default": true
+			},
+			{
+				"id": "seed",
+				"label": "Seed",
+				"hint": "The same effect and seed always play the same way: a new seed plays it a little differently.",
+				"type": "number",
+				"min": 1,
+				"max": 9999,
+				"step": 1,
+				"default": 1
+			}
+		],
+		"presets": [],
+		"triggers": [
+			{
+				"id": "again",
+				"label": "Replay",
+				"hint": "Plays it again from the start."
+			}
+		]
+	},
+	"credits": [
+		{
+			"files": "assets/",
+			"license": "MIT",
+			"source": "https://github.com/patch-gg/pixelfx",
+			"author": "Patch (pixelfx); parts adapted from Hugo Duprez, MIT (NOTICE-pixelfx.md)"
+		},
+		{
+			"files": "thumbs/",
+			"license": "MIT",
+			"source": "https://github.com/patch-gg/pixelfx",
+			"author": "Patch (pictures of the effects, drawn by pixelfx)"
+		},
+		{
+			"files": "assets/red-hat-mono-*.woff2",
+			"license": "OFL-1.1",
+			"source": "https://github.com/RedHatOfficial/RedHatFont",
+			"author": "The Red Hat Project Authors (Red Hat Mono)"
+		},
+		{
+			"files": "assets/funnel-sans-*.woff2",
+			"license": "OFL-1.1",
+			"source": "https://github.com/Dicotype/Funnel",
+			"author": "The Funnel Project Authors (Funnel Sans)"
+		}
+	]
+}

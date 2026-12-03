@@ -1,0 +1,8 @@
+Pixel effects (a block demo on Patch)
+
+pixelfx by Patch, MIT. https://github.com/patch-gg/pixelfx  Licence: LICENSE-pixelfx.txt.
+  Parts adapted from Hugo Duprez's open-source pixel art VFX, MIT, (c) 2026 Hugo Duprez: NOTICE-pixelfx.md.
+Red Hat Mono (assets/red-hat-mono-*.woff2): The Red Hat Project Authors, SIL Open Font License 1.1: OFL-red-hat-mono.txt.
+Funnel Sans (assets/funnel-sans-*.woff2): The Funnel Project Authors, SIL Open Font License 1.1: OFL-funnel-sans.txt.
+The pictures of the effects (thumbs/): drawn by pixelfx (make-thumbs.mjs), Patch, MIT.
+The block demo page (index.html): Patch, MIT.
