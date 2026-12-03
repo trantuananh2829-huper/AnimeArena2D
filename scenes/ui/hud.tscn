@@ -1,0 +1,230 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1_hud"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vfx/aim_reticle.png" id="3_reticle"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_combo_panel"]
+bg_color = Color(0.05, 0.06, 0.14, 0.86)
+border_width_left = 2
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.32, 0.88, 1, 0.88)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+content_margin_left = 8.0
+content_margin_top = 4.0
+content_margin_right = 8.0
+content_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_combo_fill"]
+bg_color = Color(0.42, 0.94, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_panel"]
+bg_color = Color(0.05, 0.05, 0.11, 0.82)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.28, 0.78, 0.98, 0.72)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+content_margin_left = 5.0
+content_margin_top = 4.0
+content_margin_right = 6.0
+content_margin_bottom = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar_bg"]
+bg_color = Color(0.08, 0.09, 0.18, 0.95)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.2, 0.32, 0.52, 0.9)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bar_fill"]
+bg_color = Color(0.32, 0.88, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tag"]
+bg_color = Color(0.05, 0.05, 0.11, 0.76)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.92, 0.25, 0.62, 0.68)
+content_margin_left = 6.0
+content_margin_top = 3.0
+content_margin_right = 6.0
+content_margin_bottom = 3.0
+
+[node name="HUD" type="CanvasLayer"]
+layer = 10
+script = ExtResource("1_hud")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="TopLeftPanel" type="PanelContainer" parent="Root"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 216.0
+offset_bottom = 58.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="HBox" type="HBoxContainer" parent="Root/TopLeftPanel"]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Portrait" type="TextureRect" parent="Root/TopLeftPanel/HBox"]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="InfoVBox" type="VBoxContainer" parent="Root/TopLeftPanel/HBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 2
+
+[node name="NameRow" type="HBoxContainer" parent="Root/TopLeftPanel/HBox/InfoVBox"]
+layout_mode = 2
+
+[node name="CharName" type="Label" parent="Root/TopLeftPanel/HBox/InfoVBox/NameRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.95, 0.97, 1, 1)
+theme_override_font_sizes/font_size = 10
+text = ""
+
+[node name="DashRow" type="HBoxContainer" parent="Root/TopLeftPanel/HBox/InfoVBox"]
+layout_mode = 2
+
+[node name="DashLabel" type="Label" parent="Root/TopLeftPanel/HBox/InfoVBox/DashRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.7, 0.78, 0.92, 1)
+theme_override_font_sizes/font_size = 8
+text = "DASH"
+
+[node name="DashStatus" type="Label" parent="Root/TopLeftPanel/HBox/InfoVBox/DashRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 8
+text = "READY"
+
+[node name="DashBar" type="ProgressBar" parent="Root/TopLeftPanel/HBox/InfoVBox"]
+custom_minimum_size = Vector2(0, 7)
+layout_mode = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_bar_bg")
+theme_override_styles/fill = SubResource("StyleBoxFlat_bar_fill")
+value = 100.0
+show_percentage = false
+
+[node name="LocationTag" type="PanelContainer" parent="Root"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -168.0
+offset_top = 8.0
+offset_right = -8.0
+offset_bottom = 30.0
+grow_horizontal = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_tag")
+
+[node name="LocationLabel" type="Label" parent="Root/LocationTag"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.84, 0.95, 1)
+theme_override_font_sizes/font_size = 9
+text = "SHIBUYA SCRAMBLE · NIGHT"
+horizontal_alignment = 1
+
+[node name="ComboPanel" type="PanelContainer" parent="Root"]
+visible = false
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -126.0
+offset_top = 38.0
+offset_right = -8.0
+offset_bottom = 92.0
+grow_horizontal = 0
+pivot_offset = Vector2(59, 27)
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_combo_panel")
+
+[node name="ComboVBox" type="VBoxContainer" parent="Root/ComboPanel"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="CountRow" type="HBoxContainer" parent="Root/ComboPanel/ComboVBox"]
+layout_mode = 2
+alignment = 2
+theme_override_constants/separation = 4
+
+[node name="ComboCount" type="Label" parent="Root/ComboPanel/ComboVBox/CountRow"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.96, 1, 1)
+theme_override_font_sizes/font_size = 20
+text = "4"
+
+[node name="HitsTag" type="Label" parent="Root/ComboPanel/ComboVBox/CountRow"]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_colors/font_color = Color(0.86, 0.94, 1, 0.92)
+theme_override_font_sizes/font_size = 9
+text = "HITS"
+
+[node name="MoveLabel" type="Label" parent="Root/ComboPanel/ComboVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.98, 0.56, 0.88, 1)
+theme_override_font_sizes/font_size = 8
+text = "BACK KICK!"
+horizontal_alignment = 2
+
+[node name="ComboTimerBar" type="ProgressBar" parent="Root/ComboPanel/ComboVBox"]
+custom_minimum_size = Vector2(0, 4)
+layout_mode = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_bar_bg")
+theme_override_styles/fill = SubResource("StyleBoxFlat_combo_fill")
+value = 100.0
+show_percentage = false
+
+[node name="ControlsHint" type="PanelContainer" parent="Root"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = -26.0
+offset_right = 330.0
+offset_bottom = -7.0
+grow_vertical = 0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_panel")
+
+[node name="HintLabel" type="Label" parent="Root/ControlsHint"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.84, 0.88, 0.96, 1)
+theme_override_font_sizes/font_size = 8
+text = "WASD: Move  |  Mouse: Aim  |  SPACE/SHIFT: Dash  |  ESC: Menu"
+
+[node name="AimReticle" type="Sprite2D" parent="."]
+z_index = 100
+texture_filter = 1
+texture = ExtResource("3_reticle")

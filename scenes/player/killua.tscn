@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/player/gojo.tscn" id="1_body"]
+[ext_resource type="Script" path="res://scripts/player/killua.gd" id="2_player"]
+
+[node name="Killua" instance=ExtResource("1_body")]
+script = ExtResource("2_player")
+move_speed = 165.0
+acceleration = 1900.0
+dash_speed = 495.0
+dash_duration = 0.11
+dash_cooldown = 0.7
+max_hp = 460
+blue_cooldown = 4.5
+red_cooldown = 9.0
+purple_cooldown = 12.0

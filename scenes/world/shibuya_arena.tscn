@@ -1,0 +1,479 @@
+[gd_scene load_steps=22 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/shibuya_arena.gd" id="1_arena"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shibuya/shibuya_ground.png" id="2_ground"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shibuya/neon_building.png" id="3_bldg"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shibuya/subway_canopy.png" id="4_subway"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shibuya/vending_machine.png" id="5_vend"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shibuya/taxi_car.png" id="6_taxi"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shibuya/street_lamp.png" id="7_lamp"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shibuya/road_barricade.png" id="8_barricade"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shibuya/traffic_cone.png" id="9_cone"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shibuya/guardrail_h.png" id="10_rail"]
+[ext_resource type="Texture2D" path="res://assets/sprites/vfx/glow_soft.png" id="11_glow"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_add"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="Rect_wall_h"]
+size = Vector2(960, 24)
+
+[sub_resource type="RectangleShape2D" id="Rect_wall_v"]
+size = Vector2(24, 640)
+
+[sub_resource type="RectangleShape2D" id="Rect_bldg"]
+size = Vector2(138, 64)
+
+[sub_resource type="RectangleShape2D" id="Rect_subway"]
+size = Vector2(118, 46)
+
+[sub_resource type="RectangleShape2D" id="Rect_vend"]
+size = Vector2(36, 22)
+
+[sub_resource type="RectangleShape2D" id="Rect_taxi"]
+size = Vector2(84, 34)
+
+[sub_resource type="CircleShape2D" id="Circle_lamp"]
+radius = 8.0
+
+[sub_resource type="RectangleShape2D" id="Rect_barricade"]
+size = Vector2(54, 16)
+
+[sub_resource type="CircleShape2D" id="Circle_cone"]
+radius = 7.0
+
+[sub_resource type="RectangleShape2D" id="Rect_rail"]
+size = Vector2(58, 12)
+
+[node name="ShibuyaArena" type="Node2D"]
+y_sort_enabled = true
+script = ExtResource("1_arena")
+
+[node name="Ground" type="Sprite2D" parent="."]
+z_index = -10
+texture_filter = 1
+texture = ExtResource("2_ground")
+centered = false
+
+[node name="ArenaBounds" type="StaticBody2D" parent="."]
+
+[node name="NorthWall" type="CollisionShape2D" parent="ArenaBounds"]
+position = Vector2(480, 34)
+shape = SubResource("Rect_wall_h")
+
+[node name="SouthWall" type="CollisionShape2D" parent="ArenaBounds"]
+position = Vector2(480, 628)
+shape = SubResource("Rect_wall_h")
+
+[node name="WestWall" type="CollisionShape2D" parent="ArenaBounds"]
+position = Vector2(8, 320)
+shape = SubResource("Rect_wall_v")
+
+[node name="EastWall" type="CollisionShape2D" parent="ArenaBounds"]
+position = Vector2(952, 320)
+shape = SubResource("Rect_wall_v")
+
+[node name="NeonPools" type="Node2D" parent="."]
+z_index = -5
+
+[node name="GlowNW" type="Sprite2D" parent="NeonPools" groups=["shibuya_neon"]]
+modulate = Color(0.2, 0.85, 1, 0.28)
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(280, 175)
+scale = Vector2(1.9, 1.2)
+texture = ExtResource("11_glow")
+metadata/base_alpha = 0.28
+
+[node name="GlowNE" type="Sprite2D" parent="NeonPools" groups=["shibuya_neon"]]
+modulate = Color(1, 0.22, 0.65, 0.28)
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(680, 175)
+scale = Vector2(1.9, 1.2)
+texture = ExtResource("11_glow")
+metadata/base_alpha = 0.28
+
+[node name="GlowSW" type="Sprite2D" parent="NeonPools" groups=["shibuya_neon"]]
+modulate = Color(1, 0.25, 0.62, 0.25)
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(280, 470)
+scale = Vector2(1.8, 1.2)
+texture = ExtResource("11_glow")
+metadata/base_alpha = 0.25
+
+[node name="GlowSE" type="Sprite2D" parent="NeonPools" groups=["shibuya_neon"]]
+modulate = Color(0.22, 0.88, 1, 0.25)
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(680, 470)
+scale = Vector2(1.8, 1.2)
+texture = ExtResource("11_glow")
+metadata/base_alpha = 0.25
+
+[node name="GlowSubway" type="Sprite2D" parent="NeonPools" groups=["shibuya_neon"]]
+modulate = Color(0.18, 0.95, 0.62, 0.28)
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(480, 108)
+scale = Vector2(2.2, 1.1)
+texture = ExtResource("11_glow")
+metadata/base_alpha = 0.28
+
+[node name="GlowTaxiHeadL" type="Sprite2D" parent="NeonPools"]
+modulate = Color(1, 0.92, 0.65, 0.34)
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(228, 248)
+scale = Vector2(0.95, 0.55)
+texture = ExtResource("11_glow")
+
+[node name="GlowTaxiHeadR" type="Sprite2D" parent="NeonPools"]
+modulate = Color(1, 0.92, 0.65, 0.34)
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(732, 396)
+scale = Vector2(0.95, 0.55)
+texture = ExtResource("11_glow")
+
+[node name="YSortEntities" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Bldg_NW1" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(86, 114)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Bldg_NW1"]
+texture_filter = 1
+texture = ExtResource("3_bldg")
+offset = Vector2(0, -48)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Bldg_NW1"]
+position = Vector2(0, -24)
+shape = SubResource("Rect_bldg")
+
+[node name="Bldg_NW2" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(236, 114)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Bldg_NW2"]
+texture_filter = 1
+texture = ExtResource("3_bldg")
+offset = Vector2(0, -48)
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Bldg_NW2"]
+position = Vector2(0, -24)
+shape = SubResource("Rect_bldg")
+
+[node name="Bldg_NE1" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(724, 114)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Bldg_NE1"]
+texture_filter = 1
+texture = ExtResource("3_bldg")
+offset = Vector2(0, -48)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Bldg_NE1"]
+position = Vector2(0, -24)
+shape = SubResource("Rect_bldg")
+
+[node name="Bldg_NE2" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(874, 114)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Bldg_NE2"]
+texture_filter = 1
+texture = ExtResource("3_bldg")
+offset = Vector2(0, -48)
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Bldg_NE2"]
+position = Vector2(0, -24)
+shape = SubResource("Rect_bldg")
+
+[node name="SubwayCanopy" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(480, 96)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/SubwayCanopy"]
+texture_filter = 1
+texture = ExtResource("4_subway")
+offset = Vector2(0, -34)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/SubwayCanopy"]
+position = Vector2(0, -16)
+shape = SubResource("Rect_subway")
+
+[node name="Vending_NW" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(276, 154)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Vending_NW"]
+texture_filter = 1
+texture = ExtResource("5_vend")
+offset = Vector2(0, -26)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Vending_NW"]
+position = Vector2(0, -8)
+shape = SubResource("Rect_vend")
+
+[node name="Vending_SE" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(704, 526)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Vending_SE"]
+texture_filter = 1
+texture = ExtResource("5_vend")
+offset = Vector2(0, -26)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Vending_SE"]
+position = Vector2(0, -8)
+shape = SubResource("Rect_vend")
+
+[node name="Vending_SW" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(142, 526)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Vending_SW"]
+texture_filter = 1
+texture = ExtResource("5_vend")
+offset = Vector2(0, -26)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Vending_SW"]
+position = Vector2(0, -8)
+shape = SubResource("Rect_vend")
+
+[node name="Taxi_West" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(166, 250)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Taxi_West"]
+texture_filter = 1
+texture = ExtResource("6_taxi")
+offset = Vector2(0, -18)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Taxi_West"]
+position = Vector2(0, -10)
+shape = SubResource("Rect_taxi")
+
+[node name="Taxi_East" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(794, 396)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Taxi_East"]
+texture_filter = 1
+texture = ExtResource("6_taxi")
+offset = Vector2(0, -18)
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Taxi_East"]
+position = Vector2(0, -10)
+shape = SubResource("Rect_taxi")
+
+[node name="Lamp_NW" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(312, 180)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Lamp_NW"]
+texture_filter = 1
+texture = ExtResource("7_lamp")
+offset = Vector2(0, -44)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Lamp_NW"]
+position = Vector2(0, -4)
+shape = SubResource("Circle_lamp")
+
+[node name="Lamp_NE" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(648, 180)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Lamp_NE"]
+texture_filter = 1
+texture = ExtResource("7_lamp")
+offset = Vector2(0, -44)
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Lamp_NE"]
+position = Vector2(0, -4)
+shape = SubResource("Circle_lamp")
+
+[node name="Lamp_SW" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(312, 466)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Lamp_SW"]
+texture_filter = 1
+texture = ExtResource("7_lamp")
+offset = Vector2(0, -44)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Lamp_SW"]
+position = Vector2(0, -4)
+shape = SubResource("Circle_lamp")
+
+[node name="Lamp_SE" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(648, 466)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Lamp_SE"]
+texture_filter = 1
+texture = ExtResource("7_lamp")
+offset = Vector2(0, -44)
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Lamp_SE"]
+position = Vector2(0, -4)
+shape = SubResource("Circle_lamp")
+
+[node name="Barricade_S1" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(400, 562)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Barricade_S1"]
+texture_filter = 1
+texture = ExtResource("8_barricade")
+offset = Vector2(0, -14)
+
+[node name="Beacon" type="Sprite2D" parent="YSortEntities/Barricade_S1" groups=["hazard_beacon"]]
+modulate = Color(1, 0.72, 0.14, 0.6)
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(0, -24)
+scale = Vector2(0.55, 0.45)
+texture = ExtResource("11_glow")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Barricade_S1"]
+position = Vector2(0, -6)
+shape = SubResource("Rect_barricade")
+
+[node name="Barricade_S2" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(560, 562)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Barricade_S2"]
+texture_filter = 1
+texture = ExtResource("8_barricade")
+offset = Vector2(0, -14)
+
+[node name="Beacon" type="Sprite2D" parent="YSortEntities/Barricade_S2" groups=["hazard_beacon"]]
+modulate = Color(1, 0.72, 0.14, 0.6)
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(0, -24)
+scale = Vector2(0.55, 0.45)
+texture = ExtResource("11_glow")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Barricade_S2"]
+position = Vector2(0, -6)
+shape = SubResource("Rect_barricade")
+
+[node name="Barricade_W" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(82, 356)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Barricade_W"]
+texture_filter = 1
+texture = ExtResource("8_barricade")
+offset = Vector2(0, -14)
+
+[node name="Beacon" type="Sprite2D" parent="YSortEntities/Barricade_W" groups=["hazard_beacon"]]
+modulate = Color(1, 0.72, 0.14, 0.6)
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(0, -24)
+scale = Vector2(0.55, 0.45)
+texture = ExtResource("11_glow")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Barricade_W"]
+position = Vector2(0, -6)
+shape = SubResource("Rect_barricade")
+
+[node name="Barricade_E" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(878, 286)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Barricade_E"]
+texture_filter = 1
+texture = ExtResource("8_barricade")
+offset = Vector2(0, -14)
+
+[node name="Beacon" type="Sprite2D" parent="YSortEntities/Barricade_E" groups=["hazard_beacon"]]
+modulate = Color(1, 0.72, 0.14, 0.6)
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(0, -24)
+scale = Vector2(0.55, 0.45)
+texture = ExtResource("11_glow")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Barricade_E"]
+position = Vector2(0, -6)
+shape = SubResource("Rect_barricade")
+
+[node name="Guardrail_NW" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(186, 188)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Guardrail_NW"]
+texture_filter = 1
+texture = ExtResource("10_rail")
+offset = Vector2(0, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Guardrail_NW"]
+position = Vector2(0, -4)
+shape = SubResource("Rect_rail")
+
+[node name="Guardrail_NE" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(774, 188)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Guardrail_NE"]
+texture_filter = 1
+texture = ExtResource("10_rail")
+offset = Vector2(0, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Guardrail_NE"]
+position = Vector2(0, -4)
+shape = SubResource("Rect_rail")
+
+[node name="Guardrail_SW" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(186, 456)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Guardrail_SW"]
+texture_filter = 1
+texture = ExtResource("10_rail")
+offset = Vector2(0, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Guardrail_SW"]
+position = Vector2(0, -4)
+shape = SubResource("Rect_rail")
+
+[node name="Guardrail_SE" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(774, 456)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Guardrail_SE"]
+texture_filter = 1
+texture = ExtResource("10_rail")
+offset = Vector2(0, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Guardrail_SE"]
+position = Vector2(0, -4)
+shape = SubResource("Rect_rail")
+
+[node name="Cone_1" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(236, 236)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Cone_1"]
+texture_filter = 1
+texture = ExtResource("9_cone")
+offset = Vector2(0, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Cone_1"]
+position = Vector2(0, -4)
+shape = SubResource("Circle_cone")
+
+[node name="Cone_2" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(724, 408)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Cone_2"]
+texture_filter = 1
+texture = ExtResource("9_cone")
+offset = Vector2(0, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Cone_2"]
+position = Vector2(0, -4)
+shape = SubResource("Circle_cone")
+
+[node name="Cone_3" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(350, 560)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Cone_3"]
+texture_filter = 1
+texture = ExtResource("9_cone")
+offset = Vector2(0, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Cone_3"]
+position = Vector2(0, -4)
+shape = SubResource("Circle_cone")
+
+[node name="Cone_4" type="StaticBody2D" parent="YSortEntities"]
+position = Vector2(610, 560)
+
+[node name="Sprite2D" type="Sprite2D" parent="YSortEntities/Cone_4"]
+texture_filter = 1
+texture = ExtResource("9_cone")
+offset = Vector2(0, -10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="YSortEntities/Cone_4"]
+position = Vector2(0, -4)
+shape = SubResource("Circle_cone")

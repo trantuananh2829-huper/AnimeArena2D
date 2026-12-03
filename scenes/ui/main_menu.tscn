@@ -1,0 +1,513 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/main_menu.gd" id="1_menu"]
+[ext_resource type="Texture2D" path="res://assets/sprites/shibuya/shibuya_ground.png" id="2_bg"]
+[ext_resource type="Texture2D" path="res://assets/sprites/gojo/gojo_portrait.png" id="3_gojo_portrait"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_panel"]
+bg_color = Color(0.05, 0.05, 0.12, 0.9)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.28, 0.78, 0.98, 0.75)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+content_margin_left = 12.0
+content_margin_top = 10.0
+content_margin_right = 12.0
+content_margin_bottom = 10.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_card_active"]
+bg_color = Color(0.07, 0.09, 0.19, 0.95)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.38, 0.92, 1, 0.95)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_card_locked"]
+bg_color = Color(0.06, 0.06, 0.11, 0.85)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.26, 0.28, 0.42, 0.65)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+content_margin_left = 8.0
+content_margin_top = 8.0
+content_margin_right = 8.0
+content_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_btn_normal"]
+bg_color = Color(0.09, 0.11, 0.22, 0.95)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.28, 0.78, 0.98, 0.72)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+content_margin_left = 10.0
+content_margin_top = 5.0
+content_margin_right = 10.0
+content_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_btn_hover"]
+bg_color = Color(0.14, 0.24, 0.42, 0.98)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.42, 0.95, 1, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+content_margin_left = 10.0
+content_margin_top = 5.0
+content_margin_right = 10.0
+content_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_btn_placeholder"]
+bg_color = Color(0.07, 0.07, 0.14, 0.85)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.42, 0.34, 0.52, 0.65)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+content_margin_left = 10.0
+content_margin_top = 5.0
+content_margin_right = 10.0
+content_margin_bottom = 5.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBox_bottom"]
+bg_color = Color(0.04, 0.04, 0.09, 0.88)
+border_width_top = 1
+border_color = Color(0.92, 0.25, 0.62, 0.6)
+content_margin_left = 10.0
+content_margin_top = 4.0
+content_margin_right = 10.0
+content_margin_bottom = 4.0
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Backdrop" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bg")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="DarkOverlay" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03, 0.03, 0.08, 0.76)
+
+[node name="Header" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 16.0
+offset_bottom = 72.0
+grow_horizontal = 2
+theme_override_constants/separation = 2
+
+[node name="Title" type="Label" parent="Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.98, 1, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.08, 0.22, 1)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 20
+text = "2D ANIME ARENA"
+horizontal_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Header"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.42, 0.72, 1)
+theme_override_font_sizes/font_size = 9
+text = "SHIBUYA SCRAMBLE · NIGHT"
+horizontal_alignment = 1
+
+[node name="CenterArea" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 66.0
+offset_bottom = -28.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HomePanel" type="PanelContainer" parent="CenterArea"]
+custom_minimum_size = Vector2(230, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_panel")
+
+[node name="VBox" type="VBoxContainer" parent="CenterArea/HomePanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="MenuLabel" type="Label" parent="CenterArea/HomePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 10
+text = "MAIN MENU"
+horizontal_alignment = 1
+
+[node name="PlayButton" type="Button" parent="CenterArea/HomePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBox_btn_normal")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "PLAY"
+
+[node name="CharButton" type="Button" parent="CenterArea/HomePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.98, 1, 1)
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBox_btn_normal")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "CHOOSE CHARACTER"
+
+[node name="SettingsButton" type="Button" parent="CenterArea/HomePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.84, 0.88, 0.96, 1)
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBox_btn_placeholder")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "SETTINGS"
+
+[node name="QuitButton" type="Button" parent="CenterArea/HomePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.82, 0.84, 0.92, 1)
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBox_btn_placeholder")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "QUIT"
+
+[node name="ModePanel" type="PanelContainer" parent="CenterArea"]
+visible = false
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_panel")
+
+[node name="VBox" type="VBoxContainer" parent="CenterArea/ModePanel"]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="ModeLabel" type="Label" parent="CenterArea/ModePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 10
+text = "SELECT GAME MODE"
+horizontal_alignment = 1
+
+[node name="VersusButton" type="Button" parent="CenterArea/ModePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.68, 0.7, 0.82, 1)
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBox_btn_placeholder")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "VERSUS MODE   [COMING SOON]"
+
+[node name="TrainingButton" type="Button" parent="CenterArea/ModePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.95, 0.99, 1, 1)
+theme_override_font_sizes/font_size = 11
+theme_override_styles/normal = SubResource("StyleBox_btn_normal")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "TRAINING MODE   (DUMMY)"
+
+[node name="EndlessButton" type="Button" parent="CenterArea/ModePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.68, 0.7, 0.82, 1)
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBox_btn_placeholder")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "ENDLESS MODE   [COMING SOON]"
+
+[node name="BackButton" type="Button" parent="CenterArea/ModePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.84, 0.88, 0.96, 1)
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = SubResource("StyleBox_btn_placeholder")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "< BACK"
+
+[node name="SettingsPanel" type="PanelContainer" parent="CenterArea"]
+visible = false
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_panel")
+
+[node name="VBox" type="VBoxContainer" parent="CenterArea/SettingsPanel"]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="Title" type="Label" parent="CenterArea/SettingsPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 10
+text = "CONTROL SETTINGS"
+horizontal_alignment = 1
+
+[node name="Description" type="Label" parent="CenterArea/SettingsPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.84, 0.96, 1)
+theme_override_font_sizes/font_size = 8
+text = "Choose the control scheme that fits your device"
+horizontal_alignment = 1
+
+[node name="ComputerButton" type="Button" parent="CenterArea/SettingsPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBox_btn_normal")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "COMPUTER"
+
+[node name="PhoneButton" type="Button" parent="CenterArea/SettingsPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBox_btn_normal")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "PHONE"
+
+[node name="AutoButton" type="Button" parent="CenterArea/SettingsPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+theme_override_styles/normal = SubResource("StyleBox_btn_placeholder")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "AUTO"
+
+[node name="StatusLabel" type="Label" parent="CenterArea/SettingsPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.82, 0.42, 1)
+theme_override_font_sizes/font_size = 9
+text = ""
+horizontal_alignment = 1
+
+[node name="BackButton" type="Button" parent="CenterArea/SettingsPanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = SubResource("StyleBox_btn_placeholder")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "< BACK"
+
+[node name="CharPanel" type="PanelContainer" parent="CenterArea"]
+visible = false
+custom_minimum_size = Vector2(460, 0)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_panel")
+
+[node name="VBox" type="VBoxContainer" parent="CenterArea/CharPanel"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="CharTitle" type="Label" parent="CenterArea/CharPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 10
+text = "CHOOSE CHARACTER"
+horizontal_alignment = 1
+
+[node name="RosterRow" type="HBoxContainer" parent="CenterArea/CharPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+alignment = 1
+
+[node name="GojoCard" type="PanelContainer" parent="CenterArea/CharPanel/VBox/RosterRow"]
+custom_minimum_size = Vector2(140, 145)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_card_active")
+
+[node name="VBox" type="VBoxContainer" parent="CenterArea/CharPanel/VBox/RosterRow/GojoCard"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Portrait" type="TextureRect" parent="CenterArea/CharPanel/VBox/RosterRow/GojoCard/VBox"]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+texture = ExtResource("3_gojo_portrait")
+stretch_mode = 5
+
+[node name="Name" type="Label" parent="CenterArea/CharPanel/VBox/RosterRow/GojoCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.98, 1, 1)
+theme_override_font_sizes/font_size = 10
+text = "SATORU GOJO"
+horizontal_alignment = 1
+
+[node name="Desc" type="Label" parent="CenterArea/CharPanel/VBox/RosterRow/GojoCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.68, 0.82, 0.96, 1)
+theme_override_font_sizes/font_size = 8
+text = "Limitless Dash
+8-Dir Movement"
+horizontal_alignment = 1
+
+[node name="SelectGojoButton" type="Button" parent="CenterArea/CharPanel/VBox/RosterRow/GojoCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = SubResource("StyleBox_btn_normal")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "SELECTED"
+
+[node name="KilluaCard" type="PanelContainer" parent="CenterArea/CharPanel/VBox/RosterRow"]
+custom_minimum_size = Vector2(140, 145)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_card_active")
+
+[node name="VBox" type="VBoxContainer" parent="CenterArea/CharPanel/VBox/RosterRow/KilluaCard"]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Portrait" type="TextureRect" parent="CenterArea/CharPanel/VBox/RosterRow/KilluaCard/VBox"]
+texture_filter = 1
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Name" type="Label" parent="CenterArea/CharPanel/VBox/RosterRow/KilluaCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.98, 1, 1)
+theme_override_font_sizes/font_size = 10
+text = "KILLUA ZOLDYCK"
+horizontal_alignment = 1
+
+[node name="Desc" type="Label" parent="CenterArea/CharPanel/VBox/RosterRow/KilluaCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.68, 0.82, 0.96, 1)
+theme_override_font_sizes/font_size = 8
+text = "Lightning Nen
+8-Dir Movement"
+horizontal_alignment = 1
+
+[node name="SelectKilluaButton" type="Button" parent="CenterArea/CharPanel/VBox/RosterRow/KilluaCard/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.95, 1, 1)
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = SubResource("StyleBox_btn_normal")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "SELECT"
+
+[node name="LockedCard2" type="PanelContainer" parent="CenterArea/CharPanel/VBox/RosterRow"]
+custom_minimum_size = Vector2(130, 145)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBox_card_locked")
+
+[node name="VBox" type="VBoxContainer" parent="CenterArea/CharPanel/VBox/RosterRow/LockedCard2"]
+layout_mode = 2
+theme_override_constants/separation = 6
+alignment = 1
+
+[node name="Icon" type="Label" parent="CenterArea/CharPanel/VBox/RosterRow/LockedCard2/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.45, 0.48, 0.62, 1)
+theme_override_font_sizes/font_size = 20
+text = "?"
+horizontal_alignment = 1
+
+[node name="Name" type="Label" parent="CenterArea/CharPanel/VBox/RosterRow/LockedCard2/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.58, 0.6, 0.72, 1)
+theme_override_font_sizes/font_size = 9
+text = "COMING SOON"
+horizontal_alignment = 1
+
+[node name="SelectLocked2" type="Button" parent="CenterArea/CharPanel/VBox/RosterRow/LockedCard2/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.58, 0.68, 1)
+theme_override_font_sizes/font_size = 8
+theme_override_styles/normal = SubResource("StyleBox_btn_placeholder")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "LOCKED"
+
+[node name="BackButton" type="Button" parent="CenterArea/CharPanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.84, 0.88, 0.96, 1)
+theme_override_font_sizes/font_size = 9
+theme_override_styles/normal = SubResource("StyleBox_btn_placeholder")
+theme_override_styles/hover = SubResource("StyleBox_btn_hover")
+theme_override_styles/focus = SubResource("StyleBox_btn_hover")
+text = "< BACK"
+
+[node name="BottomBar" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -24.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBox_bottom")
+
+[node name="SelectedCharLabel" type="Label" parent="BottomBar"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_colors/font_color = Color(0.42, 0.94, 1, 1)
+theme_override_font_sizes/font_size = 9
+text = "FIGHTER: SATORU GOJO"
+
+[node name="StatusLabel" type="Label" parent="BottomBar"]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_colors/font_color = Color(1, 0.78, 0.9, 1)
+theme_override_font_sizes/font_size = 9
+text = ""
+horizontal_alignment = 2

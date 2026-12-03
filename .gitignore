@@ -1,0 +1,10 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Build artifacts, local config, and secrets
+build/
+export_presets.cfg
+.claude/settings.local.json
+__pycache__/
+*.pyc

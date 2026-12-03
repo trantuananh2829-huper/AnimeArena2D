@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://dleptm8s7qc5s"]
+
+[ext_resource type="PackedScene" path="res://scenes/world/shibuya_arena.tscn" id="1_arena"]
+[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="3_hud"]
+[ext_resource type="Script" uid="uid://b6mmc03do284d" path="res://scripts/world/arena_camera.gd" id="4_cam"]
+[ext_resource type="Script" path="res://scripts/main.gd" id="5_main"]
+
+[node name="Main" type="Node2D" unique_id=1360332297]
+y_sort_enabled = true
+script = ExtResource("5_main")
+
+[node name="NightAtmosphere" type="CanvasModulate" parent="." unique_id=459202853]
+color = Color(0.88, 0.9, 0.98, 1)
+
+[node name="ShibuyaArena" parent="." unique_id=737441451 instance=ExtResource("1_arena")]
+
+[node name="ArenaCamera" type="Camera2D" parent="." unique_id=1613238017]
+position = Vector2(1440, 1020)
+limit_left = 0
+limit_top = 0
+limit_right = 2880
+limit_bottom = 1920
+script = ExtResource("4_cam")
+
+[node name="HUD" parent="." unique_id=1033747502 instance=ExtResource("3_hud")]

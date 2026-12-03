@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "godot": {
+      "command": "node",
+      "args": [
+        "C:/Users/Admin/Documents/HermesWorkspace/godot-mcp/server/server.mjs"
+      ],
+      "env": {
+        "GODOT_PROJECT_PATH": "C:/Users/Admin/Documents/GodotGames/2d-anime-arena",
+        "GODOT_BIN": "C:/Users/Admin/Desktop/Godot/Godot_v4.7.2-stable_win64.exe",
+        "GODOT_MCP_PORT": "8756"
+      }
+    },
+    "blender": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--with",
+        "mcp",
+        "python",
+        "C:/Users/Admin/Documents/GodotGames/2d-anime-arena/tools/blender_server.py"
+      ]
+    }
+  }
+}
